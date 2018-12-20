@@ -13,6 +13,10 @@ Welcome to the poboquant wiki!
 1.3 在程序中调用添加的simnow账户,例如添加simnow账户时将其“账户名称”填写为“simnowtest”，则在策略代码中也使用此名称“simnowtest”，参考以下代码：
 ![image](https://i.postimg.cc/YCKd7Gfp/linksimnowstep4.jpg)
 
+在simnow账户连接完成，策略上架运行时，可以在系统日志里检查simnow账户登录状态。
+
+![image](https://i.postimg.cc/rmkdFTZR/linksimnowstep5.jpg)
+
 
 
 
