@@ -6,3 +6,5 @@
 
 2，检查“系统”日志，如果代码出现问题，系统日志会显示错误信息。当开始测试后，用户日志未显示足够信息，而回测无法执行，用户一般可以在系统日志查询代码出错信息。
 ![image](https://i.postimg.cc/026PQ8QX/way-Debug3.jpg)
+在系统日志中，出错信息会被明确指出
+![image](https://i.postimg.cc/vHVnFwWf/way-Debug4.jpg)
