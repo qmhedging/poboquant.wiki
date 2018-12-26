@@ -8,3 +8,10 @@
 ![image](https://i.postimg.cc/026PQ8QX/way-Debug3.jpg)
 在系统日志中，出错信息会被明确指出
 ![image](https://i.postimg.cc/vHVnFwWf/way-Debug4.jpg)
+
+例子：
+比如开始回测后，用户日志未能显示预期的信息：
+![image](https://i.postimg.cc/pXcPc768/waydebug5.jpg)
+
+此时需要查看系统日志，定位出错的语句,系统日志中“main.py”即为用户写的代码，系统一般会提示出错行号：
+![image](https://i.postimg.cc/nLBZzLcY/way-Debug6.jpg)
