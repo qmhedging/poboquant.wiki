@@ -3,4 +3,4 @@
 ！[image](http://pjz5bjefa.bkt.clouddn.com/tick1.jpg)
 
 2，在回测时选择“tick”
-![image](http://pjz5bjefa.bkt.clouddn.com/tick2.jpg)
+！[image](http://pjz5bjefa.bkt.clouddn.com/tick2.jpg)
