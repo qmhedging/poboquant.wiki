@@ -8,4 +8,5 @@
 ![image](https://gitee.com/qmhedging/draftCode/blob/master/tick2.jpg)
 
 做分钟级别回测与此类似，在回测时选择“分钟”即可。
+![image](http://pjz5bjefa.bkt.clouddn.com/tick3.jpg)
 ![image](https://gitee.com/qmhedging/draftCode/blob/master/tick3.jpg)
