@@ -3,4 +3,4 @@
 
 2. 如何在poboquant中debug[How to debug in poboquant](https://github.com/qmhedging/poboquant/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8poboquant%E4%B8%ADDebug)
 
-3.如何做tick级别回测[How to back test on Tick Level](https://github.com/qmhedging/poboquant/wiki/%E5%A6%82%E4%BD%95%E5%81%9Atick%E7%BA%A7%E5%88%AB%E5%9B%9E%E6%B5%8B)
+3. 如何做tick级别回测[How to back test on Tick Level](https://github.com/qmhedging/poboquant/wiki/%E5%A6%82%E4%BD%95%E5%81%9Atick%E7%BA%A7%E5%88%AB%E5%9B%9E%E6%B5%8B)
