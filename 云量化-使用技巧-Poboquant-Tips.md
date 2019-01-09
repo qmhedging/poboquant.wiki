@@ -1,6 +1,6 @@
 Welcome to the poboquant wiki!
 # 1，如何用云量化连接simnow账户
-
+注意连接实盘账户和simnow账户大致相同，这里仅以simnow账户为例
 1.1 登录云量化系统，选择“用户设置”。
 ![image](https://i.postimg.cc/mkf1jxXR/link-Simnowstep1.jpg)
 
