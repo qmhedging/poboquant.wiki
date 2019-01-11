@@ -15,3 +15,8 @@
 
 此时需要查看系统日志，定位出错的语句,系统日志中“main.py”即为用户写的代码，系统一般会提示出错行号：
 ![image](https://i.postimg.cc/nLBZzLcY/way-Debug6.jpg)
+
+如果策略已经上架，会进入不可编辑状态，此时需要先将策略停止（如果该策略仍在运行），下架。然后进行修改。修改好后重新上架。
+
+[![image.jpg](https://i.postimg.cc/cCzfGTJf/image.jpg)](https://postimg.cc/jnzDzHPj)
+
