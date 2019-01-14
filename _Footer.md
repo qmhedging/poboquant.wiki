@@ -4,3 +4,5 @@
 2. 如何在poboquant中debug[How to debug in poboquant](https://github.com/qmhedging/poboquant/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8poboquant%E4%B8%ADDebug)
 
 3. 如何做tick级别回测[How to back test on Tick Level](https://github.com/qmhedging/poboquant/wiki/%E5%A6%82%E4%BD%95%E5%81%9Atick%E7%BA%A7%E5%88%AB%E5%9B%9E%E6%B5%8B)
+
+4. 如何用poboquant实现交易信号、成交信息提醒[How to send emails to notify trading signals and closed trades with poboquant](https://github.com/qmhedging/poboquant/wiki/%E5%A6%82%E4%BD%95%E7%94%A8poboquant%E5%8F%91%E9%80%81%E9%82%AE%E4%BB%B6%E6%8F%90%E9%86%92%E4%BA%A4%E6%98%93%E4%BF%A1%E5%8F%B7%E3%80%81%E6%88%90%E4%BA%A4%E4%BF%A1%E6%81%AF)
