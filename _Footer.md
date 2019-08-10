@@ -22,3 +22,5 @@
 10. Python还是C++？---您的量化策略应该用哪种编程语言[Python vs C++ in Quant Trading](https://quant.pobo.net.cn/doc?name=cppvspython&menu=false)
 
 11. 如何用真格量化快速接入实盘交易[How to start live trading](https://quant.pobo.net.cn/doc?name=pluginaccount&menu=false)
+
+12. 真格量化的Debug技巧[Tips for Debug in Poboquant](https://quant.pobo.net.cn/doc?name=tipsfordebug)
