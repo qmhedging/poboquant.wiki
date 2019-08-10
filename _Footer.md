@@ -9,7 +9,7 @@
 
 5. Poboquant如何导入外部文件[How to import files into Poboquant](https://github.com/qmhedging/poboquant/wiki/Poboquant%E5%A6%82%E4%BD%95%E5%BC%95%E5%85%A5%E5%A4%96%E9%83%A8%E6%96%87%E4%BB%B6)
 
-
+6. 真格量化入门课程——①量化策略思路入门[What's Quant Trading with Poboquant](https://quant.pobo.net.cn/doc?name=introlesson1&menu=false) 
 
 6. 真格量化入门课程——②真格量化Python策略编写思路[How to write python code in Poboquant](https://quant.pobo.net.cn/doc?name=introlesson2&menu=false)
 
@@ -26,3 +26,5 @@
 12. 真格量化的Debug技巧[Tips for Debug in Poboquant](https://quant.pobo.net.cn/doc?name=tipsfordebug)
 
 13. 如何在真格量化撤单[Cancel Orders in Poboquant](https://quant.pobo.net.cn/doc?name=cancelorders&menu=false)
+
+14. 想做精细的交易控制？您需要用好OnTradeDeal函数[Control the Trade Flow with OnTradeDeal](https://quant.pobo.net.cn/doc?name=ontradedeal&menu=false)
