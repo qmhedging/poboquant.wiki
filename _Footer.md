@@ -10,6 +10,7 @@
 5. Poboquant如何导入外部文件[How to import files into Poboquant](https://github.com/qmhedging/poboquant/wiki/Poboquant%E5%A6%82%E4%BD%95%E5%BC%95%E5%85%A5%E5%A4%96%E9%83%A8%E6%96%87%E4%BB%B6)
 
 
+
 6. 真格量化入门课程——②真格量化Python策略编写思路[How to write python code in Poboquant](https://quant.pobo.net.cn/doc?name=introlesson2&menu=false)
 
 7. 想跑次高频策略？快来看看Numpy处理真格量化tick数据的技巧[Tick Strategy with Poboquant](https://quant.pobo.net.cn/doc?name=numpywithticks&menu=false)
@@ -17,3 +18,5 @@
 8. 策略跑得比熊猫还慢？--您也许错过了闪电侠Deque[Deque vs Pandas](https://quant.pobo.net.cn/doc?name=dequevspanda&menu=false)
 
 9. 看不懂“bal.CashBalance”？--简介Python的面向对象编程方法[Objects in Python](https://quant.pobo.net.cn/doc?name=objectorientedPython&menu=false)
+
+10. Python还是C++？---您的量化策略应该用哪种编程语言[Python vs C++ in Quant Trading](https://quant.pobo.net.cn/doc?name=cppvspython&menu=false)
