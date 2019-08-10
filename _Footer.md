@@ -20,3 +20,5 @@
 9. 看不懂“bal.CashBalance”？--简介Python的面向对象编程方法[Objects in Python](https://quant.pobo.net.cn/doc?name=objectorientedPython&menu=false)
 
 10. Python还是C++？---您的量化策略应该用哪种编程语言[Python vs C++ in Quant Trading](https://quant.pobo.net.cn/doc?name=cppvspython&menu=false)
+
+11. 如何用真格量化快速接入实盘交易[How to start live trading](https://quant.pobo.net.cn/doc?name=pluginaccount&menu=false)
