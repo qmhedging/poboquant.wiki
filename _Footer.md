@@ -9,4 +9,4 @@
 
 5. Poboquant如何导入外部文件[How to import files into Poboquant](https://github.com/qmhedging/poboquant/wiki/Poboquant%E5%A6%82%E4%BD%95%E5%BC%95%E5%85%A5%E5%A4%96%E9%83%A8%E6%96%87%E4%BB%B6)
 
-6.真格量化入门课程——②真格量化Python策略编写思路
+6. 真格量化入门课程——②真格量化Python策略编写思路[How to write python code in Poboquant](https://quant.pobo.net.cn/doc?name=introlesson2&menu=false)
