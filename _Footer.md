@@ -12,6 +12,8 @@
 
 6. 真格量化入门课程——②真格量化Python策略编写思路[How to write python code in Poboquant](https://quant.pobo.net.cn/doc?name=introlesson2&menu=false)
 
-7.想跑次高频策略？快来看看Numpy处理真格量化tick数据的技巧[Tick Strategy with Poboquant](https://quant.pobo.net.cn/doc?name=numpywithticks&menu=false)
+7. 想跑次高频策略？快来看看Numpy处理真格量化tick数据的技巧[Tick Strategy with Poboquant](https://quant.pobo.net.cn/doc?name=numpywithticks&menu=false)
 
-8.策略跑得比熊猫还慢？--您也许错过了闪电侠Deque[Deque vs Pandas](https://quant.pobo.net.cn/doc?name=dequevspanda&menu=false)
+8. 策略跑得比熊猫还慢？--您也许错过了闪电侠Deque[Deque vs Pandas](https://quant.pobo.net.cn/doc?name=dequevspanda&menu=false)
+
+9. 看不懂“bal.CashBalance”？--简介Python的面向对象编程方法[Objects in Python](https://quant.pobo.net.cn/doc?name=objectorientedPython&menu=false)
