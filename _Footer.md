@@ -30,3 +30,5 @@
 14. 想做精细的交易控制？您需要用好OnTradeDeal函数[Control the Trade Flow with OnTradeDeal](https://quant.pobo.net.cn/doc?name=ontradedeal&menu=false)
 
 15. 如何用真格量化读取策略附件Excel[Upload and Read Attachments to Poboquant ](https://quant.pobo.net.cn/doc?name=uploadexcel&menu=false)
+
+16. 如何使用真格量化智能单[Use SmartOrder in Poboquant](https://quant.pobo.net.cn/doc?name=smartorder&menu=false)
