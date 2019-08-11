@@ -32,3 +32,5 @@
 15. 如何用真格量化读取策略附件Excel[Upload and Read Attachments to Poboquant ](https://quant.pobo.net.cn/doc?name=uploadexcel&menu=false)
 
 16. 如何使用真格量化智能单[Use SmartOrder in Poboquant](https://quant.pobo.net.cn/doc?name=smartorder&menu=false)
+
+17. 真格量化常见报错信息和Debug流程[Error Info and Debug in Poboquant](https://quant.pobo.net.cn/doc?name=pythondebug&menu=false)
