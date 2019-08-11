@@ -34,3 +34,5 @@
 16. 如何使用真格量化智能单[Use SmartOrder in Poboquant](https://quant.pobo.net.cn/doc?name=smartorder&menu=false)
 
 17. 真格量化常见报错信息和Debug流程[Error Info and Debug in Poboquant](https://quant.pobo.net.cn/doc?name=pythondebug&menu=false)
+
+18. 策略“回测美如画，实盘烂如渣”？真格量化告诉您如何处理[Adjust strategy for live trading in Poboquant](https://quant.pobo.net.cn/doc?name=backtestcheck&menu=false)
