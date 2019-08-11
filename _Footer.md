@@ -28,3 +28,5 @@
 13. 如何在真格量化撤单[Cancel Orders in Poboquant](https://quant.pobo.net.cn/doc?name=cancelorders&menu=false)
 
 14. 想做精细的交易控制？您需要用好OnTradeDeal函数[Control the Trade Flow with OnTradeDeal](https://quant.pobo.net.cn/doc?name=ontradedeal&menu=false)
+
+15. 如何用真格量化读取策略附件Excel[Upload and Read Attachments to Poboquant ](https://quant.pobo.net.cn/doc?name=uploadexcel&menu=false)
