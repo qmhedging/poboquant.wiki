@@ -38,3 +38,5 @@
 18. 策略“回测美如画，实盘烂如渣”？真格量化告诉您如何处理[Adjust strategy for live trading in Poboquant](https://quant.pobo.net.cn/doc?name=backtestcheck&menu=false)
 
 19. “天下武功唯快不破”--真格量化常见高频交易策略简介[High Frequency Trading Strategies in Poboquant](https://quant.pobo.net.cn/doc?name=introHighFrequency&menu=false)
+
+20. 真格量化支持的第三方库[Third Party Python Libraries](https://quant.pobo.net.cn/doc?name=api#%E9%99%84%E5%BD%95%E4%BA%8C-%E6%94%AF%E6%8C%81%E7%9A%84python%E7%AC%AC%E4%B8%89%E6%96%B9%E5%BA%93)
